@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<!--<< Header Area >>-->
+
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- ✅ SEO Meta Tags -->
+    <meta name="author" content="Curry & Grill Conroe">
+    <meta name="description" content="Easily access Curry & Grill Conroe on Uber Eats, DoorDash, Google Maps, and social platforms. Order authentic Indian food online or find us near you.">
+    <meta name="keywords" content="Curry & Grill Conroe, Order Indian Food Online, Uber Eats Conroe, DoorDash Indian Restaurant, Conroe Indian Takeout, Google Maps Indian Food">
+
+    <!-- ✅ Open Graph -->
+    <meta property="og:title" content="Curry & Grill Conroe – Order Online or Find Us">
+    <meta property="og:description" content="Quick access to Curry & Grill on Uber Eats, DoorDash, Google Maps, and more. Authentic Indian cuisine at your fingertips.">
+    <meta property="og:image" content="assets/img/og-cover.jpg"> <!-- replace with your banner -->
+    <meta property="og:url" content="https://yourdomain.com/navigation.html">
+    <meta property="og:type" content="website">
+
+    <!-- ✅ Page Title -->
+    <title>Curry & Grill Conroe | Order Online | Delivery & Map Links</title>
+
+    <!-- ✅ Favicon -->
+    <link rel="shortcut icon" href="assets/img/favicon.png">
+
+    <!-- ✅ CSS Files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/meanmenu.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- ✅ Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+
+    <!-- ✅ Your Custom Styles -->
+    <style>
+        .pricing-entry {
+            margin-bottom: 20px;
+        }
+
+        .img {
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-pills .nav-link {
+            border-radius: 5px;
+            border-color: orange;
+            text-align: center;
+            align-items: center;
+            margin: 0 5px;
+        }
+
+        .nav-pills .nav-link.active,
+        .nav-pills .show > .nav-link {
+            color: #fff;
+            background-color: orange;
+        }
+
+        .nav-pills {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .icon-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .icon-container .icon {
+            width: 100%;
+            max-width: 100px;
+            transition: transform 0.3s ease-in-out;
+            border-radius: 25%;
+        }
+
+        .icon-container .icon:hover {
+            transform: scale(1.1);
+        }
+
+        .animate-left {
+            animation: slideInLeft 1s ease-out forwards;
+        }
+
+        .animate-right {
+            animation: slideInRight 1s ease-out forwards;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                transform: translateX(-100%);
+            }
+            to {
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                transform: translateX(100%);
+            }
+            to {
+                transform: translateX(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .icon-container {
+                justify-content: center;
+            }
+
+            .icon-container .icon {
+                max-width: 120px;
+            }
+        }
+    </style>
+</head>
+
+
+<body class="bg-color2">
+
+    <div class="mouse-cursor cursor-outer"></div>
+    <div class="mouse-cursor cursor-inner"></div>
+
+    <!-- Back To Top Start -->
+    <button id="back-top" class="back-to-top">
+        <i class="fa-regular fa-arrow-up"></i>
+    </button>
+
+    <!-- Offcanvas Area Start -->
+    <div class="fix-area">
+        <div class="offcanvas__info">
+            <div class="offcanvas__wrapper">
+                <div class="offcanvas__content">
+                    <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
+                        <div class="offcanvas__logo">
+                            <a href="index.html">
+                                <img src="assets/img/logo/Curry-Grill-logo.svg" alt="logo-img">
+                            </a>
+                        </div>
+                        <div class="offcanvas__close">
+                            <button>
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="text d-none d-lg-block">
+                        Experience authentic Indian flavors at Curry & Grill Conroe. Serving delicious  Lunch,
+                        Dinner, and our signature Hyderabadi Biryani.
+                    </p>
+
+
+                    <div class="mobile-menu fix mb-3"></div>
+
+                    <div class="offcanvas__contact">
+                        <h4>Contact Info</h4>
+                        <ul>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon">
+                                    <i class="fal fa-map-marker-alt"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a target="_blank" href="#">1082 FM830, Willis, TX 77318</a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="fal fa-envelope"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a href="mailto:curryandgrillconroe@gmail.com">curryandgrillconroe@gmail.com</a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="fal fa-clock"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a target="_blank" href="#">Everyday : 9:00 AM – 9:00 PM</a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="far fa-phone"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a href="tel:3464775843">+(346)4775843</a>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="header-button mt-4">
+                            <a href="www.clover.com/online-ordering/curry-and-grill-conroe-willis" class="theme-btn">
+                                <span class="button-content-wrapper d-flex align-items-center justify-content-center">
+                                    <span class="button-icon"><i
+                                            class="fa-sharp fa-regular fa-cart-shopping bg-transparent text-white me-2"></i></span>
+                                    <span class="button-text">ORDER NOW</span>
+                                </span>
+                            </a>
+                        </div>
+
+                        <div class="social-icon d-flex align-items-center">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="offcanvas__overlay"></div>
+
+    <!-- Header Section Start -->
+    <header class="header-section-2">
+        <div class="black-bg"></div>
+        <div class="red-bg"></div>
+        <div class="container-fluid">
+            <div class="main-header-wrapper-2">
+                <div class="logo-image">
+                    <a href="index.html">
+                        <img src="assets/img/logo/Curry-Grill-logo.svg" alt="img">
+                    </a>
+                </div>
+                <div class="main-header-items">
+                    <div id="header-sticky" class="header-2">
+                        <div class="mega-menu-wrapper">
+                            <div class="header-main">
+                                <div class="logo">
+                                    <a href="index.html" class="header-logo">
+                                        <img src="assets/img/logo/Curry-Grill-logo.svg" alt="logo-img">
+                                    </a>
+                                </div>
+                                <div class="header-left">
+                                    <div class="mean__menu-wrapper">
+                                        <div class="main-menu">
+                                            <nav id="mobile-menu">
+                                                <ul>
+                                                    <li class="has-dropdown active menu-thumb">
+                                                        <a href="index.html">
+                                                            Home
+                                                        </a>
+                                                    </li>
+                                                    <li class="has-dropdown">
+                                                        <a href="about.html">
+                                                            About Us
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="menu.html">
+                                                            Menu
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="contact.html">
+                                                            Contact Us
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="header-right d-flex justify-content-end align-items-center">
+                                    <a class="theme-btn" href="menu.html">ORDER NOW </a>
+                                    <div class="header__hamburger d-xl-block my-auto">
+                                        <div class="sidebar__toggle">
+                                            <i class="fas fa-bars"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container" id="menu" style="padding-top: 50px;">
+        <div class="col-md-12 text-center">
+            <h3 class="mb-4">Stay Connected with Us!</h3>
+            <p class="mb-4">Follow us on social media, check out our ratings, and find our location to keep up with all
+                things Curry & Grill Conroe!</p>
+
+            <!-- Social Icons Container -->
+            <div class="icon-container d-flex justify-content-center flex-wrap">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/curryandgrillconroe/" target="_blank"
+                    class="icon d-inline-block m-3">
+                    <img src="assets/img/social/instagram.png" alt="Instagram" class="img-fluid"
+                        title="Follow us on Instagram!">
+                </a>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/profile.php?id=61575168676408"
+                    target="_blank" class="icon d-inline-block m-3">
+                    <img src="assets/img/social/facebook.png" alt="Facebook" class="img-fluid"
+                        title="Like us on Facebook!">
+                </a>
+                <!-- WhatsApp -->
+                <a href="https://wa.me/13464775843?text=Hi%20Curry%20and%20Grill%20Conroe!%20I%27d%20like%20to%20know%20more%20about%20your%20menu" target="_blank" class="icon d-inline-block m-3">
+                    <img src="assets/img/social/logo.png" alt="WhatsApp" class="img-fluid"
+                        title="Chat with us on WhatsApp!">
+                </a>
+                <!-- Map -->
+                <a href="https://g.page/r/CR-slqFzIuZJEBM/review" target="_blank" class="icon d-inline-block m-3">
+                    <img src="assets/img/social/google-maps.png" alt="Find us on the map" class="img-fluid"
+                        title="Find our location!">
+                </a>
+                <!-- Rating -->
+                <a href="menu.html" target="_blank" class="icon d-inline-block m-3">
+                    <img src="assets/img/social/menu.png" alt="Rating" class="img-fluid" title="Rate us on Yelp!">
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="overflow-hidden space">
+        <div class="container">
+            <div class="row align-items-center flex-row-reverse">
+                <div class="col-xl-7 mb-25 mb-xl-0">
+                    <div class="img-box7">
+                        <div class="img1 flipY">
+                            <img src="assets/img/restaurant-image.png" alt="Why">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-5 text-center text-xl-start">
+                    <div class="title-area mb-35">
+                        <!-- <span class="sub-title3"><img src="assets/img/theme-img/title_icon.svg" alt="Icon">Food Delivery</span> -->
+                        <h2 class="sec-title title-ani">Where Good Food Meets Fast Delivery</h2>
+                        <div class="text-ani">
+                            <p class="sec-text">
+                                Craving your favorites from Curry & Grill Conroe? We've partnered with trusted delivery
+                                platforms to
+                                bring your meals hot and fresh — right to your doorstep. Order now via your preferred
+                                app and enjoy
+                                authentic Indian flavors from the comfort of your home.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="check-feature-wrap d-flex flex-wrap gap-3">
+                        <div class="partner-btn">
+                            <a href="https://www.ubereats.com/store/curry-and-grill-conroe-indian-cuizine/PriIiLSvUSa0Tsdyn9NUNQ" target="_blank">
+                                <img class="partner-image" style="height: 100px; width: 100px; border-radius: 25%;"
+                                    src="assets/img/partner/uber-eats.png" alt="Ubereats">
+                            </a>
+                        </div>
+                        <div class="partner-btn">
+                            <a href="https://www.doordash.com/store/curry-and-grill-conroe---indian-cuizine-willis-33994995/67630148/" target="_blank">
+                                <img style="height: 100px; width: 100px; border-radius: 25%;"
+                                    src="assets/img/partner/doordash.png" alt="Doordash">
+                            </a>
+                        </div>
+                        <div class="partner-btn">
+                            <a href="https://www.grubhub.com/restaurant/curry-and-grill-conroe-1082-farm-to-market-road-830-willis/11187424" target="_blank">
+                                <img style="height:100px; width: 100px; border-radius: 25%;"
+                                    src="assets/img/partner/grubhub.jpg" alt="Grubhub">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section    S T A R T -->
+    <footer class="footer-section bg-title fix">
+        <div class="footer-widgets-wrapper">
+            <div class="shape1 float-bob-y d-none d-xxl-block"><img src="assets/img/shape/footerShape1_1.png"
+                    alt="shape"></div>
+            <div class="shape2 d-none d-xxl-block"><img src="assets/img/shape/footerShape1_2.png" alt="shape"></div>
+            <div class="shape3 d-none d-xxl-block"><img src="assets/img/shape/footerShape1_3.png" alt="shape"></div>
+            <div class="shape4  d-none d-xxl-block"><img src="assets/img/shape/footerShape1_4.png" alt="shape"></div>
+            <div class="container">
+                <div class="footer-top">
+                    <div class="row gy-4">
+                        <div class="col-lg-4">
+                            <div class="fancy-box">
+                                <div class="item1"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="item2">
+                                    <h6>Address</h6>
+                                    <p>1082 FM830, Willis, Conroe, TX 77318 </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 d-flex justify-content-start justify-content-lg-end">
+                            <div class="fancy-box">
+                                <div class="item1"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="item2">
+                                    <h6>send email</h6>
+                                    <p style="word-break: break-all;">
+                                        curryandgrillconroe
+                                        <span class="d-sm-none"><br></span>
+                                        @gmail.com
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 d-flex justify-content-start justify-content-lg-end">
+                            <div class="fancy-box">
+                                <div class="item1"><i class="fa-regular fa-phone-volume"></i></div>
+                                <div class="item2">
+                                    <h6>Contact Us</h6>
+                                    <p>+3464775843</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                        <div class="single-footer-widget">
+                            <div class="widget-head">
+                                <a href="index.html">
+                                    <img src="assets/img/logo/Curry-Grill-logo.svg" alt="logo-img">
+                                </a>
+                            </div>
+                            <div class="footer-content">
+                                <p>
+                                    Serving Authentic Indian Cuisine in Conroe — Fresh, Flavorful & Crafted with Love.
+                                </p>
+                                <div class="social-icon d-flex align-items-center">
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 ps-xl-5 wow fadeInUp" data-wow-delay=".4s">
+                        <div class="single-footer-widget">
+                            <div class="widget-head">
+                                <h3>Quick Links</h3>
+                            </div>
+                            <ul class="list-area">
+
+                                <li>
+                                    <a href="index.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        Home
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="menu.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        Menu
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="about.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        About Us
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="contact.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        Contact
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 ps-xl-5 wow fadeInUp" data-wow-delay=".4s">
+                        <div class="single-footer-widget">
+                            <div class="widget-head">
+                                <h3>Our Menu</h3>
+                            </div>
+                            <ul class="list-area">
+                                <li>
+                                    <a href="menu.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        Break Fast
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="menu.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        Main Course
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="menu.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        Choice of Breads
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="menu.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        Beverages
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="menu.html">
+                                        <i class="fa-solid fa-chevrons-right"></i>
+                                        Kids Menu
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 ps-xl-5 wow fadeInUp" data-wow-delay=".4s">
+                        <div class="single-footer-widget">
+                            <div class="widget-head">
+                                <h3>Opening Hours</h3>
+                            </div>
+                            <ul class="list-area">
+                                <li class="mb-2">
+                                    Monday – Sunday : <span class="text-theme-color2"> 11 AM - 9.30 PM </span>
+                                </li>
+                            </ul>
+                            <form action="#" class="mt-4">
+                                <div class="form-control">
+                                    <input class="email" type="email" placeholder="Your email address">
+                                    <button type="submit" class="submit-btn"><i
+                                            class="fa-solid fa-arrow-right-long"></i></button>
+                                </div>
+                                <div class="form-control style2 mt-3">
+                                    <input id="checkbox" name="checkbox" type="checkbox">
+                                    <label for="checkbox">I agree to the <a href="contact.html">Privacy Policy.
+                                        </a></label>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-wrapper d-flex align-items-center justify-content-between">
+                    <p class="wow fadeInLeft" data-wow-delay=".3s">
+                        © All Copyright 2025 by <a href="index.html">Curry And Grill Conroe</a>
+                    </p>
+                    <ul class="brand-logo wow fadeInRight" data-wow-delay=".5s">
+                        <li>
+                            <a class="text-white" href="contact.html">
+                                Terms & Condition
+                            </a>
+                        </li>
+                        <li>
+                            <a class="text-white" href="contact.html">
+                                Privacy Policy
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!--<< All JS Plugins >>-->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <!--<< Bootstrap Js >>-->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!--<< Waypoints Js >>-->
+    <script src="assets/js/jquery.waypoints.js"></script>
+    <!--<< Counterup Js >>-->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <!--<< Viewport Js >>-->
+    <script src="assets/js/viewport.jquery.js"></script>
+    <!--<< Magnific popup Js >>-->
+    <script src="assets/js/magnific-popup.min.js"></script>
+    <!--<< Tilt Js >>-->
+    <script src="assets/js/tilt.min.js"></script>
+    <!--<< Swiper Slider Js >>-->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <!--<< MeanMenu Js >>-->
+    <script src="assets/js/jquery.meanmenu.min.js"></script>
+    <!--<< Wow Animation Js >>-->
+    <script src="assets/js/wow.min.js"></script>
+    <!--<< Nice Select Js >>-->
+    <script src="assets/js/nice-select.min.js"></script>
+    <!--<< Main.js >>-->
+    <script src="assets/js/main.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.1/ScrollTrigger.min.js"></script>
+</body>
+
+</html>
